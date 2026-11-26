@@ -321,14 +321,15 @@
     },
     "fxpad": {
       "name": "FX Pad",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "description": "The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-fxpad.git",
       "component_path": "components/crosspad-fxpad",
       "icon": "fxpad.png",
       "category": "audio",
       "platforms": [
-        "esp-idf"
+        "esp-idf",
+        "pc"
       ],
       "requires": {
         "crosspad-core": ">=2.48.0,<3.0.0",
