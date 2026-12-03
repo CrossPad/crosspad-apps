@@ -52,11 +52,14 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 <!-- APP_TABLE_START -->
 | App | Version | Description | Platforms | Requires | Repo |
 |-----|---------|-------------|-----------|----------|------|
+| **Acid** | 0.1.0 | CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit | esp-idf, pc | core >=2.46.0,<3.0.0, gui >=2.13.0,<3.0.0 | [CrossPad/crosspad-acid](https://github.com/CrossPad/crosspad-acid) |
 | **App Store** | 0.1.1 | Browse, install, and manage CrossPad apps from the registry | pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-appstore](https://github.com/CrossPad/crosspad-appstore) |
 | **Arrange** | 0.43.1 | Four audio tracks of bounced clips on a timeline | esp-idf, pc | core >=2.46.0,<3.0.0, gui >=2.0.0,<3.0.0 | [CrossPad/crosspad-arrange](https://github.com/CrossPad/crosspad-arrange) |
 | **DAW Control** | 0.5.0 | DAW controller surface: pads play the DAW, the DAW lights the pads and fills the screen (FL Studio, Ableton Live, REAPER) | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-dawcontrol](https://github.com/CrossPad/crosspad-dawcontrol) |
 | **DOOM** | 0.1.0 | DOOM (doomgeneric) on the pads, the encoder and the panel; the one app of the doom firmware kit | pc, esp-idf | core >=2.0.0,<3.0.0, gui >=2.0.0,<3.0.0 | [CrossPad/crosspad-doom](https://github.com/CrossPad/crosspad-doom) |
+| **Drift** | 0.1.0 | An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit | esp-idf | core >=2.47.0,<3.0.0, gui >=2.0.0,<3.0.0 | [CrossPad/crosspad-drift](https://github.com/CrossPad/crosspad-drift) |
 | **FX Pad** | 0.2.4 | The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit | esp-idf, pc | core >=2.48.0,<3.0.0, gui >=2.0.0,<3.0.0 | [CrossPad/crosspad-fxpad](https://github.com/CrossPad/crosspad-fxpad) |
+| **Grain** | 0.2.0 | CrossPad GRAIN: a granular synth and Repeater over one sample (the card, a take from the inputs or the demo), with filter, crush, delay and reverb; the one app of the grain firmware kit | esp-idf, pc | core >=2.46.0,<3.0.0, gui >=2.13.0,<3.0.0 | [CrossPad/crosspad-grain](https://github.com/CrossPad/crosspad-grain) |
 | **Instructions** | 0.3.0 | Markdown-based instructions and help viewer | esp-idf, arduino, pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-instructions](https://github.com/CrossPad/crosspad-instructions) |
 | **Mixer** | 0.22.1 | Audio mixer/router — dynamic IAudioNode channels, multi-output routing | pc, esp-idf | core >=2.42.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-mixer](https://github.com/CrossPad/crosspad-mixer) |
 | **Pad Mixer** | 0.3.0 | Sixteen faders, one per pad | esp-idf, pc | core >=2.22.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-pad-mixer](https://github.com/CrossPad/crosspad-pad-mixer) |
@@ -73,7 +76,7 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Song** | 0.3.1 | Arrange scenes on a timeline | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-song](https://github.com/CrossPad/crosspad-song) |
 | **Synthesizer** | 0.1.0 | Polyphonic synth with 3 oscillators, ADSR, filter, effects | arduino | core >=0.3.0, gui >=0.2.0 | [CrossPad/crosspad-synthesizer](https://github.com/CrossPad/crosspad-synthesizer) |
 
-*20 official app(s)*
+*23 official app(s)*
 <!-- APP_TABLE_END -->
 
 ## Top 10 Community Apps

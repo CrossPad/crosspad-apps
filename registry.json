@@ -335,6 +335,56 @@
         "crosspad-core": ">=2.48.0,<3.0.0",
         "crosspad-gui": ">=2.0.0,<3.0.0"
       }
+    },
+    "grain": {
+      "name": "Grain",
+      "version": "0.2.0",
+      "description": "CrossPad GRAIN: a granular synth and Repeater over one sample (the card, a take from the inputs or the demo), with filter, crush, delay and reverb; the one app of the grain firmware kit",
+      "repo": "https://github.com/CrossPad/crosspad-grain.git",
+      "component_path": "components/crosspad-grain",
+      "icon": "grain.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.46.0,<3.0.0",
+        "crosspad-gui": ">=2.13.0,<3.0.0"
+      }
+    },
+    "acid": {
+      "name": "Acid",
+      "version": "0.1.0",
+      "description": "CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit",
+      "repo": "https://github.com/CrossPad/crosspad-acid.git",
+      "component_path": "components/crosspad-acid",
+      "icon": "acid.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.46.0,<3.0.0",
+        "crosspad-gui": ">=2.13.0,<3.0.0"
+      }
+    },
+    "drift": {
+      "name": "Drift",
+      "version": "0.1.0",
+      "description": "An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit",
+      "repo": "https://github.com/CrossPad/crosspad-drift.git",
+      "component_path": "components/crosspad-drift",
+      "icon": "drift.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.47.0,<3.0.0",
+        "crosspad-gui": ">=2.0.0,<3.0.0"
+      }
     }
   }
 }
