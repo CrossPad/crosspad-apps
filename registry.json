@@ -138,7 +138,7 @@
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.43.1",
+      "version": "0.43.2",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
