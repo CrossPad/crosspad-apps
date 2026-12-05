@@ -189,7 +189,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -200,7 +200,7 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.43.0,<3.0.0",
+        "crosspad-core": ">=2.50.0,<3.0.0",
         "crosspad-gui": ">=2.0.0,<3.0.0"
       }
     },
