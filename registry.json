@@ -385,6 +385,22 @@
         "crosspad-core": ">=2.47.0,<3.0.0",
         "crosspad-gui": ">=2.0.0,<3.0.0"
       }
+    },
+    "reps": {
+      "name": "REPS",
+      "version": "0.1.0",
+      "description": "CrossPad REPS: finger-drumming lessons. 15 courses, 117 one-bar grooves that loop; every hit judged (PERFECT / GOOD / MISS / EXTRA), reps counted, AUTO tempo in practice and 1-3 stars for a scored run of four reps; a built-in drum kit, a daily goal and a streak; the one app of the reps firmware kit",
+      "repo": "https://github.com/CrossPad/crosspad-reps.git",
+      "component_path": "components/crosspad-reps",
+      "icon": "reps.png",
+      "category": "music",
+      "platforms": [
+        "esp-idf"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.46.0,<3.0.0",
+        "crosspad-gui": ">=2.13.0,<3.0.0"
+      }
     }
   }
 }
