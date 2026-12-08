@@ -206,7 +206,7 @@
     },
     "recorder": {
       "name": "Recorder",
-      "version": "0.10.2",
+      "version": "0.10.3",
       "description": "Record a sample from the mics, the line-in or the pads, and trim it to a loop",
       "repo": "https://github.com/CrossPad/crosspad-recorder.git",
       "component_path": "components/crosspad-recorder",
@@ -223,7 +223,7 @@
     },
     "slicer": {
       "name": "Slicer",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "description": "Chop a loop into slices -- by its hits, into equal parts, or live on the pads -- and save it as a kit",
       "repo": "https://github.com/CrossPad/crosspad-slicer.git",
       "component_path": "components/crosspad-slicer",
@@ -355,7 +355,7 @@
     },
     "acid": {
       "name": "Acid",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "description": "CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-acid.git",
       "component_path": "components/crosspad-acid",
