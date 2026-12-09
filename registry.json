@@ -372,7 +372,7 @@
     },
     "drift": {
       "name": "Drift",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "description": "An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-drift.git",
       "component_path": "components/crosspad-drift",
