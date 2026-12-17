@@ -87,7 +87,7 @@
     },
     "sampler": {
       "name": "Sampler",
-      "version": "0.26.1",
+      "version": "0.27.0",
       "description": "Sample player with 16 pads, waveform editing, kit management",
       "repo": "https://github.com/CrossPad/crosspad-sampler.git",
       "component_path": "components/crosspad-sampler",
@@ -98,7 +98,7 @@
         "arduino"
       ],
       "requires": {
-        "crosspad-core": ">=2.42.0,<3.0.0",
+        "crosspad-core": ">=2.56.0,<3.0.0",
         "crosspad-gui": ">=2.16.0,<3.0.0"
       }
     },
