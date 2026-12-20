@@ -36,14 +36,15 @@
     },
     "sdr": {
       "name": "SDR",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "The board's own Wi-Fi radio as a receiver (ESP-SDR): the 2.4 GHz band as a spectrum, a waterfall or an I/Q constellation on the panel, frequency, rate, gain, filter and averaging on the encoder; the one app of the sdr firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-sdr.git",
       "component_path": "components/crosspad-sdr",
       "icon": "sdr.png",
       "category": "tools",
       "platforms": [
-        "esp-idf"
+        "esp-idf",
+        "pc"
       ],
       "requires": {
         "crosspad-core": ">=2.0.0,<3.0.0",
@@ -87,7 +88,7 @@
     },
     "sampler": {
       "name": "Sampler",
-      "version": "0.27.0",
+      "version": "0.28.0",
       "description": "Sample player with 16 pads, waveform editing, kit management",
       "repo": "https://github.com/CrossPad/crosspad-sampler.git",
       "component_path": "components/crosspad-sampler",
@@ -121,7 +122,7 @@
     },
     "dawcontrol": {
       "name": "DAW Control",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "DAW controller surface: pads play the DAW, the DAW lights the pads and fills the screen (FL Studio, Ableton Live, REAPER)",
       "repo": "https://github.com/CrossPad/crosspad-dawcontrol.git",
       "component_path": "components/crosspad-dawcontrol",
@@ -138,7 +139,7 @@
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.43.2",
+      "version": "0.44.0",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
@@ -149,13 +150,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.46.0,<3.0.0",
+        "crosspad-core": ">=2.58.0,<3.0.0",
         "crosspad-gui": ">=2.0.0,<3.0.0"
       }
     },
     "pad-mixer": {
       "name": "Pad Mixer",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Sixteen faders, one per pad",
       "repo": "https://github.com/CrossPad/crosspad-pad-mixer.git",
       "component_path": "components/crosspad-pad-mixer",
@@ -167,7 +168,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.22.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.1.0,<3.0.0"
       }
     },
     "song": {
@@ -189,7 +190,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -200,8 +201,8 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.50.0,<3.0.0",
-        "crosspad-gui": ">=2.0.0,<3.0.0"
+        "crosspad-core": ">=2.58.0,<3.0.0",
+        "crosspad-gui": ">=2.22.0,<3.0.0"
       }
     },
     "recorder": {
@@ -223,7 +224,7 @@
     },
     "slicer": {
       "name": "Slicer",
-      "version": "0.7.3",
+      "version": "0.8.0",
       "description": "Chop a loop into slices -- by its hits, into equal parts, or live on the pads -- and save it as a kit",
       "repo": "https://github.com/CrossPad/crosspad-slicer.git",
       "component_path": "components/crosspad-slicer",
