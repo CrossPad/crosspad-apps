@@ -105,7 +105,7 @@
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.22.1",
+      "version": "0.23.0",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -389,7 +389,7 @@
     },
     "reps": {
       "name": "REPS",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "description": "CrossPad REPS: finger-drumming lessons. 15 courses, 117 one-bar grooves that loop; every hit judged (PERFECT / GOOD / MISS / EXTRA), reps counted, AUTO tempo in practice and 1-3 stars for a scored run of four reps; a built-in drum kit, a daily goal and a streak; the one app of the reps firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-reps.git",
       "component_path": "components/crosspad-reps",
