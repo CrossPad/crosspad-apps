@@ -105,7 +105,7 @@
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.24.0",
+      "version": "0.24.1",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -139,7 +139,7 @@
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.45.0",
+      "version": "0.45.1",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
@@ -190,7 +190,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -202,7 +202,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.61.0,<3.0.0",
-        "crosspad-gui": ">=2.21.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "recorder": {
