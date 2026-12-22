@@ -19,7 +19,7 @@
     },
     "doom": {
       "name": "DOOM",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "DOOM (doomgeneric) on the pads, the encoder and the panel; the one app of the doom firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-doom.git",
       "component_path": "components/crosspad-doom",
@@ -31,7 +31,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.0.0,<3.0.0",
-        "crosspad-gui": ">=2.0.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "sdr": {
@@ -70,7 +70,7 @@
     },
     "instructions": {
       "name": "Instructions",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "Markdown-based instructions and help viewer",
       "repo": "https://github.com/CrossPad/crosspad-instructions.git",
       "component_path": "components/crosspad-instructions",
@@ -83,7 +83,7 @@
       ],
       "requires": {
         "crosspad-core": ">=1.70.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "sampler": {
@@ -105,7 +105,7 @@
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -117,12 +117,12 @@
       ],
       "requires": {
         "crosspad-core": ">=2.42.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "dawcontrol": {
       "name": "DAW Control",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "description": "DAW controller surface: pads play the DAW, the DAW lights the pads and fills the screen (FL Studio, Ableton Live, REAPER)",
       "repo": "https://github.com/CrossPad/crosspad-dawcontrol.git",
       "component_path": "components/crosspad-dawcontrol",
@@ -134,12 +134,12 @@
       ],
       "requires": {
         "crosspad-core": ">=1.70.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.44.0",
+      "version": "0.45.0",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
@@ -151,12 +151,12 @@
       ],
       "requires": {
         "crosspad-core": ">=2.58.0,<3.0.0",
-        "crosspad-gui": ">=2.0.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "pad-mixer": {
       "name": "Pad Mixer",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "description": "Sixteen faders, one per pad",
       "repo": "https://github.com/CrossPad/crosspad-pad-mixer.git",
       "component_path": "components/crosspad-pad-mixer",
@@ -168,7 +168,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.22.0,<3.0.0",
-        "crosspad-gui": ">=2.1.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "song": {
@@ -190,7 +190,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -201,8 +201,8 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.58.0,<3.0.0",
-        "crosspad-gui": ">=2.22.0,<3.0.0"
+        "crosspad-core": ">=2.61.0,<3.0.0",
+        "crosspad-gui": ">=2.21.0,<3.0.0"
       }
     },
     "recorder": {
@@ -241,7 +241,7 @@
     },
     "pitchplay": {
       "name": "Pitch Play",
-      "version": "0.15.1",
+      "version": "0.16.0",
       "description": "One sample or many, played chromatically on the pads and from a MIDI keyboard",
       "repo": "https://github.com/CrossPad/crosspad-pitchplay.git",
       "component_path": "components/crosspad-pitchplay",
@@ -252,7 +252,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.27.0,<3.0.0",
-        "crosspad-gui": ">=2.16.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "pianotiles": {
@@ -274,7 +274,7 @@
     },
     "piano": {
       "name": "Piano",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "description": "Synth piano with parameter sliders, presets, octave control",
       "repo": "https://github.com/CrossPad/crosspad-piano.git",
       "component_path": "components/crosspad-piano",
@@ -285,12 +285,12 @@
       ],
       "requires": {
         "crosspad-core": ">=1.70.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "appstore": {
       "name": "App Store",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "description": "Browse, install, and manage CrossPad apps from the registry",
       "repo": "https://github.com/CrossPad/crosspad-appstore.git",
       "component_path": "components/crosspad-appstore",
@@ -301,7 +301,7 @@
       ],
       "requires": {
         "crosspad-core": ">=1.70.0,<3.0.0",
-        "crosspad-gui": ">=1.28.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "serial-monitor": {
@@ -322,7 +322,7 @@
     },
     "fxpad": {
       "name": "FX Pad",
-      "version": "0.2.4",
+      "version": "0.3.0",
       "description": "The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-fxpad.git",
       "component_path": "components/crosspad-fxpad",
@@ -334,7 +334,7 @@
       ],
       "requires": {
         "crosspad-core": ">=2.48.0,<3.0.0",
-        "crosspad-gui": ">=2.0.0,<3.0.0"
+        "crosspad-gui": ">=2.25.0,<3.0.0"
       }
     },
     "grain": {
