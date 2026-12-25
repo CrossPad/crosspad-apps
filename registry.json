@@ -70,7 +70,7 @@
     },
     "instructions": {
       "name": "Instructions",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "Markdown-based instructions and help viewer",
       "repo": "https://github.com/CrossPad/crosspad-instructions.git",
       "component_path": "components/crosspad-instructions",
@@ -82,13 +82,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=1.70.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "sampler": {
       "name": "Sampler",
-      "version": "0.29.0",
+      "version": "0.30.0",
       "description": "Sample player with 16 pads, waveform editing, kit management",
       "repo": "https://github.com/CrossPad/crosspad-sampler.git",
       "component_path": "components/crosspad-sampler",
@@ -99,13 +99,13 @@
         "arduino"
       ],
       "requires": {
-        "crosspad-core": ">=2.56.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.24.1",
+      "version": "0.25.0",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -116,8 +116,8 @@
         "esp-idf"
       ],
       "requires": {
-        "crosspad-core": ">=2.42.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "dawcontrol": {
@@ -139,7 +139,7 @@
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.45.1",
+      "version": "0.46.0",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
@@ -150,13 +150,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.58.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "pad-mixer": {
       "name": "Pad Mixer",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "Sixteen faders, one per pad",
       "repo": "https://github.com/CrossPad/crosspad-pad-mixer.git",
       "component_path": "components/crosspad-pad-mixer",
@@ -167,8 +167,8 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.22.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "song": {
@@ -190,7 +190,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -201,13 +201,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.61.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "recorder": {
       "name": "Recorder",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "description": "Record a sample from the mics, the line-in or the pads, and trim it to a loop",
       "repo": "https://github.com/CrossPad/crosspad-recorder.git",
       "component_path": "components/crosspad-recorder",
@@ -218,13 +218,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.44.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "slicer": {
       "name": "Slicer",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "description": "Chop a loop into slices -- by its hits, into equal parts, or live on the pads -- and save it as a kit",
       "repo": "https://github.com/CrossPad/crosspad-slicer.git",
       "component_path": "components/crosspad-slicer",
@@ -235,13 +235,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.44.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "pitchplay": {
       "name": "Pitch Play",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "description": "One sample or many, played chromatically on the pads and from a MIDI keyboard",
       "repo": "https://github.com/CrossPad/crosspad-pitchplay.git",
       "component_path": "components/crosspad-pitchplay",
@@ -251,8 +251,8 @@
         "esp-idf"
       ],
       "requires": {
-        "crosspad-core": ">=2.27.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "pianotiles": {
@@ -322,7 +322,7 @@
     },
     "fxpad": {
       "name": "FX Pad",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-fxpad.git",
       "component_path": "components/crosspad-fxpad",
@@ -333,13 +333,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.48.0,<3.0.0",
-        "crosspad-gui": ">=2.25.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "grain": {
       "name": "Grain",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "CrossPad GRAIN: a granular synth and Repeater over one sample (the card, a take from the inputs or the demo), with filter, crush, delay and reverb; the one app of the grain firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-grain.git",
       "component_path": "components/crosspad-grain",
@@ -350,13 +350,13 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.46.0,<3.0.0",
-        "crosspad-gui": ">=2.13.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "acid": {
       "name": "Acid",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "description": "CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-acid.git",
       "component_path": "components/crosspad-acid",
@@ -367,24 +367,25 @@
         "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.46.0,<3.0.0",
-        "crosspad-gui": ">=2.13.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "drift": {
       "name": "Drift",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "description": "An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-drift.git",
       "component_path": "components/crosspad-drift",
       "icon": "drift.png",
       "category": "audio",
       "platforms": [
-        "esp-idf"
+        "esp-idf",
+        "pc"
       ],
       "requires": {
-        "crosspad-core": ">=2.47.0,<3.0.0",
-        "crosspad-gui": ">=2.0.0,<3.0.0"
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
       }
     },
     "reps": {
