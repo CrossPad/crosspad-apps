@@ -55,6 +55,7 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Acid** | 0.2.0 | CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-acid](https://github.com/CrossPad/crosspad-acid) |
 | **App Store** | 0.2.0 | Browse, install, and manage CrossPad apps from the registry | pc | core >=1.70.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-appstore](https://github.com/CrossPad/crosspad-appstore) |
 | **Arrange** | 0.46.0 | Four audio tracks of bounced clips on a timeline | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-arrange](https://github.com/CrossPad/crosspad-arrange) |
+| **Beat Flow** | 0.9.9 | Beat Flow: a beat in a few minutes on one loop, from what the studio's apps make -- a kit's drums, a take from the Recorder or a Slicer kit on the pads, an 808 and a Pitch Play instrument in one scale; eight sequences and a chain, overdub with undo, played by CrossPad Studio's engines, saved to BEATS by itself; the one app of the beatflow firmware kit | esp-idf | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-beatflow](https://github.com/CrossPad/crosspad-beatflow) |
 | **DAW Control** | 0.6.0 | DAW controller surface: pads play the DAW, the DAW lights the pads and fills the screen (FL Studio, Ableton Live, REAPER) | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-dawcontrol](https://github.com/CrossPad/crosspad-dawcontrol) |
 | **DOOM** | 0.2.0 | DOOM (doomgeneric) on the pads, the encoder and the panel; the one app of the doom firmware kit | pc, esp-idf | core >=2.0.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-doom](https://github.com/CrossPad/crosspad-doom) |
 | **Drift** | 0.2.0 | An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-drift](https://github.com/CrossPad/crosspad-drift) |
@@ -77,7 +78,7 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Song** | 0.3.1 | Arrange scenes on a timeline | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-song](https://github.com/CrossPad/crosspad-song) |
 | **Synthesizer** | 0.1.0 | Polyphonic synth with 3 oscillators, ADSR, filter, effects | arduino | core >=0.3.0, gui >=0.2.0 | [CrossPad/crosspad-synthesizer](https://github.com/CrossPad/crosspad-synthesizer) |
 
-*24 official app(s)*
+*25 official app(s)*
 <!-- APP_TABLE_END -->
 
 ## Top 10 Community Apps
