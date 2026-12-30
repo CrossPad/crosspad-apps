@@ -88,7 +88,7 @@
     },
     "sampler": {
       "name": "Sampler",
-      "version": "0.30.0",
+      "version": "0.31.1",
       "description": "Sample player with 16 pads, waveform editing, kit management",
       "repo": "https://github.com/CrossPad/crosspad-sampler.git",
       "component_path": "components/crosspad-sampler",
@@ -105,7 +105,7 @@
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.25.0",
+      "version": "0.25.2",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -139,7 +139,7 @@
     },
     "arrange": {
       "name": "Arrange",
-      "version": "0.46.0",
+      "version": "0.46.2",
       "description": "Four audio tracks of bounced clips on a timeline",
       "repo": "https://github.com/CrossPad/crosspad-arrange.git",
       "component_path": "components/crosspad-arrange",
@@ -190,7 +190,7 @@
     },
     "sequencer": {
       "name": "Sequencer",
-      "version": "0.18.1",
+      "version": "0.18.4",
       "description": "Record, loop and erase scenes on the pads",
       "repo": "https://github.com/CrossPad/crosspad-pattern-seq.git",
       "component_path": "components/crosspad-sequencer",
@@ -207,7 +207,7 @@
     },
     "recorder": {
       "name": "Recorder",
-      "version": "0.12.0",
+      "version": "0.12.1",
       "description": "Record a sample from the mics, the line-in or the pads, and trim it to a loop",
       "repo": "https://github.com/CrossPad/crosspad-recorder.git",
       "component_path": "components/crosspad-recorder",
@@ -241,7 +241,7 @@
     },
     "pitchplay": {
       "name": "Pitch Play",
-      "version": "0.17.0",
+      "version": "0.17.1",
       "description": "One sample or many, played chromatically on the pads and from a MIDI keyboard",
       "repo": "https://github.com/CrossPad/crosspad-pitchplay.git",
       "component_path": "components/crosspad-pitchplay",
@@ -306,7 +306,7 @@
     },
     "serial-monitor": {
       "name": "Serial Monitor",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "UART serial monitor with baud rate selection, auto-scroll, clear",
       "repo": "https://github.com/CrossPad/crosspad-serial-monitor.git",
       "component_path": "components/crosspad-serial-monitor",
@@ -322,7 +322,7 @@
     },
     "fxpad": {
       "name": "FX Pad",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "description": "The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-fxpad.git",
       "component_path": "components/crosspad-fxpad",
@@ -407,7 +407,7 @@
     },
     "beatflow": {
       "name": "Beat Flow",
-      "version": "0.9.9",
+      "version": "0.9.10",
       "description": "Beat Flow: a beat in a few minutes on one loop, from what the studio's apps make -- a kit's drums, a take from the Recorder or a Slicer kit on the pads, an 808 and a Pitch Play instrument in one scale; eight sequences and a chain, overdub with undo, played by CrossPad Studio's engines, saved to BEATS by itself; the one app of the beatflow firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-beatflow.git",
       "component_path": "components/crosspad-beatflow",
