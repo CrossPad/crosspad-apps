@@ -407,7 +407,7 @@
     },
     "beatflow": {
       "name": "Beat Flow",
-      "version": "0.9.10",
+      "version": "0.12.5",
       "description": "Beat Flow: a beat in a few minutes on one loop, from what the studio's apps make -- a kit's drums, a take from the Recorder or a Slicer kit on the pads, an 808 and a Pitch Play instrument in one scale; eight sequences and a chain, overdub with undo, played by CrossPad Studio's engines, saved to BEATS by itself; the one app of the beatflow firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-beatflow.git",
       "component_path": "components/crosspad-beatflow",
