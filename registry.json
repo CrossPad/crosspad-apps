@@ -420,6 +420,40 @@
         "crosspad-core": ">=2.65.0,<3.0.0",
         "crosspad-gui": ">=2.26.0,<3.0.0"
       }
+    },
+    "wire": {
+      "name": "Wire",
+      "version": "0.5.0",
+      "description": "Sixteen physically modelled strings: a hit strikes one, leaning on the pad bows it, and the strings in tune with it ring along; four materials, six tunings, strum across the screen; in the synth firmware kit",
+      "repo": "https://github.com/CrossPad/crosspad-wire.git",
+      "component_path": "components/crosspad-wire",
+      "icon": "wire.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
+      }
+    },
+    "choir": {
+      "name": "Choir",
+      "version": "0.4.0",
+      "description": "A small choir that sings under the fingers: hold a pad and voices sing it, press harder and the mouth opens from u to i; the bottom row is four chords whose parts walk to the nearest note, the rest solo voices in key; synthesised, no samples",
+      "repo": "https://github.com/CrossPad/crosspad-choir.git",
+      "component_path": "components/crosspad-choir",
+      "icon": "choir.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
+      }
     }
   }
 }

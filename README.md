@@ -56,6 +56,7 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **App Store** | 0.2.0 | Browse, install, and manage CrossPad apps from the registry | pc | core >=1.70.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-appstore](https://github.com/CrossPad/crosspad-appstore) |
 | **Arrange** | 0.47.0 | Four audio tracks of bounced clips on a timeline | esp-idf, pc | core >=2.69.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-arrange](https://github.com/CrossPad/crosspad-arrange) |
 | **Beat Flow** | 0.12.5 | Beat Flow: a beat in a few minutes on one loop, from what the studio's apps make -- a kit's drums, a take from the Recorder or a Slicer kit on the pads, an 808 and a Pitch Play instrument in one scale; eight sequences and a chain, overdub with undo, played by CrossPad Studio's engines, saved to BEATS by itself; the one app of the beatflow firmware kit | esp-idf | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-beatflow](https://github.com/CrossPad/crosspad-beatflow) |
+| **Choir** | 0.4.0 | A small choir that sings under the fingers: hold a pad and voices sing it, press harder and the mouth opens from u to i; the bottom row is four chords whose parts walk to the nearest note, the rest solo voices in key; synthesised, no samples | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-choir](https://github.com/CrossPad/crosspad-choir) |
 | **DAW Control** | 0.6.0 | DAW controller surface: pads play the DAW, the DAW lights the pads and fills the screen (FL Studio, Ableton Live, REAPER) | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-dawcontrol](https://github.com/CrossPad/crosspad-dawcontrol) |
 | **DOOM** | 0.2.0 | DOOM (doomgeneric) on the pads, the encoder and the panel; the one app of the doom firmware kit | pc, esp-idf | core >=2.0.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-doom](https://github.com/CrossPad/crosspad-doom) |
 | **Drift** | 0.2.0 | An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-drift](https://github.com/CrossPad/crosspad-drift) |
@@ -77,8 +78,9 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Slicer** | 0.10.0 | Chop a loop into slices -- by its hits, into equal parts, or live on the pads -- and save it as a kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-slicer](https://github.com/CrossPad/crosspad-slicer) |
 | **Song** | 0.3.1 | Arrange scenes on a timeline | esp-idf, pc | core >=1.70.0,<3.0.0, gui >=1.28.0,<3.0.0 | [CrossPad/crosspad-song](https://github.com/CrossPad/crosspad-song) |
 | **Synthesizer** | 0.1.0 | Polyphonic synth with 3 oscillators, ADSR, filter, effects | arduino | core >=0.3.0, gui >=0.2.0 | [CrossPad/crosspad-synthesizer](https://github.com/CrossPad/crosspad-synthesizer) |
+| **Wire** | 0.5.0 | Sixteen physically modelled strings: a hit strikes one, leaning on the pad bows it, and the strings in tune with it ring along; four materials, six tunings, strum across the screen; in the synth firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-wire](https://github.com/CrossPad/crosspad-wire) |
 
-*25 official app(s)*
+*27 official app(s)*
 <!-- APP_TABLE_END -->
 
 ## Top 10 Community Apps
