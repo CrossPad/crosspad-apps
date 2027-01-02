@@ -19,7 +19,7 @@
     },
     "doom": {
       "name": "DOOM",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "DOOM (doomgeneric) on the pads, the encoder and the panel; the one app of the doom firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-doom.git",
       "component_path": "components/crosspad-doom",
@@ -322,7 +322,7 @@
     },
     "fxpad": {
       "name": "FX Pad",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "description": "The board as a performance multi-effect: line 1/2, line 3/4, the mics and the computer through thirty-two effects in two banks the pads hold, an XY surface for their parameters; the one app of the fxpad firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-fxpad.git",
       "component_path": "components/crosspad-fxpad",
@@ -339,7 +339,7 @@
     },
     "grain": {
       "name": "Grain",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "CrossPad GRAIN: a granular synth and Repeater over one sample (the card, a take from the inputs or the demo), with filter, crush, delay and reverb; the one app of the grain firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-grain.git",
       "component_path": "components/crosspad-grain",
@@ -356,7 +356,7 @@
     },
     "acid": {
       "name": "Acid",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "CrossPad ACID: a synthesised 808-style drum machine and acid bass, each with its step sequencer on one clock; the one app of the acid firmware kit, and in the synth kit",
       "repo": "https://github.com/CrossPad/crosspad-acid.git",
       "component_path": "components/crosspad-acid",
@@ -373,7 +373,7 @@
     },
     "drift": {
       "name": "Drift",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "An ambient machine that plays itself; you only steer it: four drones, four melody instruments, four textures and four pulses on the pads, all in key, an XY surface for brightness and space, scenes, evolve, a sleep timer, mic seed and REC to the card; the one app of the drift firmware kit, and in the synth kit",
       "repo": "https://github.com/CrossPad/crosspad-drift.git",
       "component_path": "components/crosspad-drift",
@@ -390,7 +390,7 @@
     },
     "reps": {
       "name": "REPS",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "CrossPad REPS: finger-drumming lessons. 15 courses, 117 one-bar grooves that loop; every hit judged (PERFECT / GOOD / MISS / EXTRA), reps counted, AUTO tempo in practice and 1-3 stars for a scored run of four reps; a built-in drum kit, a daily goal and a streak; the one app of the reps firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-reps.git",
       "component_path": "components/crosspad-reps",
@@ -407,7 +407,7 @@
     },
     "beatflow": {
       "name": "Beat Flow",
-      "version": "0.14.0",
+      "version": "0.17.0",
       "description": "Beat Flow: a beat in a few minutes on one loop, from what the studio's apps make -- a kit's drums, a take from the Recorder or a Slicer kit on the pads, an 808 and a Pitch Play instrument in one scale; eight sequences and a chain, overdub with undo, played by CrossPad Studio's engines, saved to BEATS by itself; the one app of the beatflow firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-beatflow.git",
       "component_path": "components/crosspad-beatflow",
@@ -423,7 +423,7 @@
     },
     "wire": {
       "name": "Wire",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "Sixteen physically modelled strings: a hit strikes one, leaning on the pad bows it, and the strings in tune with it ring along; four materials, six tunings, strum across the screen; in the synth firmware kit",
       "repo": "https://github.com/CrossPad/crosspad-wire.git",
       "component_path": "components/crosspad-wire",
@@ -440,7 +440,7 @@
     },
     "choir": {
       "name": "Choir",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "A small choir that sings under the fingers: hold a pad and voices sing it, press harder and the mouth opens from u to i; the bottom row is four chords whose parts walk to the nearest note, the rest solo voices in key; synthesised, no samples",
       "repo": "https://github.com/CrossPad/crosspad-choir.git",
       "component_path": "components/crosspad-choir",
