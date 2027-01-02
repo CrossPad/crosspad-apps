@@ -105,7 +105,7 @@
     },
     "mixer": {
       "name": "Mixer",
-      "version": "0.25.2",
+      "version": "0.26.0",
       "description": "Audio mixer/router \u2014 dynamic IAudioNode channels, multi-output routing",
       "repo": "https://github.com/CrossPad/crosspad-mixer.git",
       "component_path": "components/crosspad-mixer",
@@ -462,6 +462,40 @@
       "repo": "https://github.com/CrossPad/crosspad-medusa.git",
       "component_path": "components/crosspad-medusa",
       "icon": "medusa.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
+      }
+    },
+    "neon": {
+      "name": "Neon",
+      "version": "0.1.0",
+      "description": "An arpeggio synth of the eighties: a pad is a chord and the chord runs; sixteen presets, sixteen patterns, eight moves to play it with, a bass and a drum machine; the notes drive in on a neon road",
+      "repo": "https://github.com/CrossPad/crosspad-neon.git",
+      "component_path": "components/crosspad-neon",
+      "icon": "neon.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
+      }
+    },
+    "orbit": {
+      "name": "Orbit",
+      "version": "0.1.0",
+      "description": "A live loop station: four loops from the microphone, a line or the computer, a column of pads each; record, overdub, undo, play them backwards or in halves, and save the mix or the tracks",
+      "repo": "https://github.com/CrossPad/crosspad-orbit.git",
+      "component_path": "components/crosspad-orbit",
+      "icon": "orbit.png",
       "category": "audio",
       "platforms": [
         "esp-idf",

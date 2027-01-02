@@ -64,7 +64,9 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Grain** | 0.3.1 | CrossPad GRAIN: a granular synth and Repeater over one sample (the card, a take from the inputs or the demo), with filter, crush, delay and reverb; the one app of the grain firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-grain](https://github.com/CrossPad/crosspad-grain) |
 | **Instructions** | 0.5.0 | Markdown-based instructions and help viewer | esp-idf, arduino, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-instructions](https://github.com/CrossPad/crosspad-instructions) |
 | **Medusa** | 0.2.0 | A chord synth: one finger is a chord of the key, the upper pads change it, the knob walks its voicing; ten sounds, a bass, strum, harp and arpeggios; the chord is a medusa whose arms are its notes | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-medusa](https://github.com/CrossPad/crosspad-medusa) |
-| **Mixer** | 0.25.2 | Audio mixer/router — dynamic IAudioNode channels, multi-output routing | pc, esp-idf | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-mixer](https://github.com/CrossPad/crosspad-mixer) |
+| **Mixer** | 0.26.0 | Audio mixer/router — dynamic IAudioNode channels, multi-output routing | pc, esp-idf | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-mixer](https://github.com/CrossPad/crosspad-mixer) |
+| **Neon** | 0.1.0 | An arpeggio synth of the eighties: a pad is a chord and the chord runs; sixteen presets, sixteen patterns, eight moves to play it with, a bass and a drum machine; the notes drive in on a neon road | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-neon](https://github.com/CrossPad/crosspad-neon) |
+| **Orbit** | 0.1.0 | A live loop station: four loops from the microphone, a line or the computer, a column of pads each; record, overdub, undo, play them backwards or in halves, and save the mix or the tracks | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-orbit](https://github.com/CrossPad/crosspad-orbit) |
 | **Pad Mixer** | 0.5.0 | Sixteen faders, one per pad | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-pad-mixer](https://github.com/CrossPad/crosspad-pad-mixer) |
 | **Piano** | 0.2.0 | Synth piano with parameter sliders, presets, octave control | pc | core >=1.70.0,<3.0.0, gui >=2.25.0,<3.0.0 | [CrossPad/crosspad-piano](https://github.com/CrossPad/crosspad-piano) |
 | **Piano Tiles** | 0.1.0 | Piano Tiles for the pads: tiles fall in four lanes, the pads show what comes, each tile plays the next note of a public-domain tune on a small piano synth; levels speed it up, best scores saved on the card; the one app of the pianotiles firmware kit | pc, esp-idf | core >=2.0.0,<3.0.0, gui >=2.0.0,<3.0.0 | [CrossPad/crosspad-pianotiles](https://github.com/CrossPad/crosspad-pianotiles) |
@@ -81,7 +83,7 @@ Step by step, with screenshots: [install/README.md](install/README.md). Afterwar
 | **Synthesizer** | 0.1.0 | Polyphonic synth with 3 oscillators, ADSR, filter, effects | arduino | core >=0.3.0, gui >=0.2.0 | [CrossPad/crosspad-synthesizer](https://github.com/CrossPad/crosspad-synthesizer) |
 | **Wire** | 0.6.0 | Sixteen physically modelled strings: a hit strikes one, leaning on the pad bows it, and the strings in tune with it ring along; four materials, six tunings, strum across the screen; in the synth firmware kit | esp-idf, pc | core >=2.65.0,<3.0.0, gui >=2.26.0,<3.0.0 | [CrossPad/crosspad-wire](https://github.com/CrossPad/crosspad-wire) |
 
-*28 official app(s)*
+*30 official app(s)*
 <!-- APP_TABLE_END -->
 
 ## Top 10 Community Apps
