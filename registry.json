@@ -454,6 +454,23 @@
         "crosspad-core": ">=2.65.0,<3.0.0",
         "crosspad-gui": ">=2.26.0,<3.0.0"
       }
+    },
+    "medusa": {
+      "name": "Medusa",
+      "version": "0.2.0",
+      "description": "A chord synth: one finger is a chord of the key, the upper pads change it, the knob walks its voicing; ten sounds, a bass, strum, harp and arpeggios; the chord is a medusa whose arms are its notes",
+      "repo": "https://github.com/CrossPad/crosspad-medusa.git",
+      "component_path": "components/crosspad-medusa",
+      "icon": "medusa.png",
+      "category": "audio",
+      "platforms": [
+        "esp-idf",
+        "pc"
+      ],
+      "requires": {
+        "crosspad-core": ">=2.65.0,<3.0.0",
+        "crosspad-gui": ">=2.26.0,<3.0.0"
+      }
     }
   }
 }
